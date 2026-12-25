@@ -1,8 +1,7 @@
-# Wave Brand 
-
 <img src="https://github.com/user-attachments/assets/0b13082a-a23b-4df4-b618-b3e120c94a1f" alt="Wave" width="330" />
 
 ---
+## Overview
 
 GitHub organization powering the tooling, automation, and website behind my [YouTube channel](https://www.youtube.com/@wave7476). Made by two best friends who met on **18th January 2022**.
 
