@@ -7,14 +7,20 @@ GitHub organization powering the tooling, automation, and website behind my [You
 
 Most of what's here is private production material: scripts, brand assets, and stream/editing tools.
 
+---
+
 ## Contact
 Got an idea, collab, or business inquiry? Reach out:
 
 ### [🟡 wavel7.business@gmail.com](mailto:wavel7.business@gmail.com)
 ### [⚪ Twitter](https://x.com/wave_ll7)
 
+---
+
 ## Website
 ### [🌐 Website](https://wave-brand.github.io/about-wave/)
+
+---
 
 ## Links to my Socials
 ### [🔴 YouTube](https://www.youtube.com/@wave7476)
