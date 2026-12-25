@@ -8,7 +8,6 @@ GitHub organization powering the tooling, automation, and website behind my [You
 Most of what's here is private production material: scripts, brand assets, and stream/editing tools.
 
 ## Contact
-
 Got an idea, collab, or business inquiry? Reach out:
 
 ### [🟡 wavel7.business@gmail.com](mailto:wavel7.business@gmail.com)
@@ -17,11 +16,11 @@ Got an idea, collab, or business inquiry? Reach out:
 ## Website
 ### [🌐 Website](https://wave-brand.github.io/about-wave/)
 
-## Links to our Socials
+## Links to my Socials
 ### [🔴 YouTube](https://www.youtube.com/@wave7476)
 ### [🟣 Twitch](https://m.twitch.tv/wave_l7/home)
 ### [⚫ TikTok](https://www.tiktok.com/@wave_l7)
-### [🔴 BilliBilli](https://www.bilibili.tv/en/space/1619706897)
+### [🔵 BilliBilli](https://www.bilibili.tv/en/space/1619706897)
 ### [⚪ Twitter](https://x.com/wave_ll7)
 
 
