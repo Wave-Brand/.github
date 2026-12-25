@@ -11,7 +11,7 @@ Most of what's here is private production material — scripts, brand assets, an
 Got an idea, collab, or business inquiry? Reach out:
 
 ### [🟡 wavel7.business@gmail.com](mailto:wavel7.business@gmail.com)
-### [⚪ X](https://x.com/wave_ll7)
+### [⚪ Twitter](https://x.com/wave_ll7)
 
 ## Website
 ### [🌐 Website](https://wave-brand.github.io/about-wave/)
@@ -20,7 +20,7 @@ Got an idea, collab, or business inquiry? Reach out:
 ### [🔴 YouTube](https://www.youtube.com/@wave7476)
 ### [🟣 Twitch](https://m.twitch.tv/wave_l7/home)
 ### [⚫ TikTok](https://www.tiktok.com/@wave_l7)
-### [⚪ Twitter](https://x.com/wave_ll7)
 ### [🔴 BilliBilli](https://www.bilibili.tv/en/space/1619706897)
+### [⚪ Twitter](https://x.com/wave_ll7)
 
 
